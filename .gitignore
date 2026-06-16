@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+dist/
+build/
+
+# Node
+node_modules/
+frontend/build/
+.npm
+
+# Data (large CSVs — download separately from Kaggle)
+backend/data/*.csv
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Env files
+*.env
+.env.*
+!.env.example
